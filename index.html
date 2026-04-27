@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ratul Chakrabarty | Freelancer & Web Specialist</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Poppins', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-slate-50 text-slate-900 font-sans selection:bg-indigo-500 selection:text-white">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-white/80 backdrop-blur-md border-b border-slate-200">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16 items-center">
+                <div class="flex-shrink-0">
+                    <a href="#" class="text-2xl font-bold bg-gradient-to-r from-indigo-600 to-violet-600 bg-clip-text text-transparent">
+                        RC.
+                    </a>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="#about" class="hover:text-indigo-600 transition-colors">About</a>
+                        <a href="#experience" class="hover:text-indigo-600 transition-colors">Experience</a>
+                        <a href="#services" class="hover:text-indigo-600 transition-colors">Services</a>
+                        <a href="#contact" class="px-4 py-2 rounded-full bg-indigo-600 text-white hover:bg-indigo-700 transition-colors">Get in Touch</a>
+                    </div>
+                </div>
+                <div class="md:hidden">
+                    <button id="mobile-menu-button" class="text-slate-600 hover:text-indigo-600 focus:outline-none">
+                        <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-slate-200">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="#about" class="block px-3 py-2 text-base font-medium hover:bg-slate-100 rounded-md">About</a>
+                <a href="#experience" class="block px-3 py-2 text-base font-medium hover:bg-slate-100 rounded-md">Experience</a>
+                <a href="#services" class="block px-3 py-2 text-base font-medium hover:bg-slate-100 rounded-md">Services</a>
+                <a href="#contact" class="block px-3 py-2 text-base font-medium text-indigo-600">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative min-h-screen flex items-center justify-center px-4 bg-gradient-to-b from-white to-slate-50 overflow-hidden">
+        <!-- Canvas Background -->
+        <canvas id="hero-canvas" class="absolute top-0 left-0 w-full h-full z-0 pointer-events-none"></canvas>
+        
+        <div class="relative z-10 max-w-6xl mx-auto text-center">
+            <h2 class="text-indigo-600 font-semibold tracking-wide uppercase mb-4 animate-fade-in">Senior Web Developer</h2>
+            <h1 class="text-5xl md:text-7xl font-bold text-slate-900 mb-6 leading-tight">
+                I'm <span class="bg-gradient-to-r from-indigo-600 to-violet-600 bg-clip-text text-transparent">Ratul Chakrabarty.</span>
+            </h1>
+            <p class="text-xl text-slate-600 mb-10 max-w-2xl mx-auto leading-relaxed">
+                With over <span class="font-bold text-slate-900">10+ years of freelance experience</span>, I specialize in crafting performant web experiences using modern HTML, JavaScript, and Tailwind CSS.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="#contact" class="px-8 py-4 bg-indigo-600 text-white rounded-xl font-semibold shadow-lg shadow-indigo-200 hover:bg-indigo-700 hover:scale-105 transition-all">
+                    Start a Project
+                </a>
+                <a href="#experience" class="px-8 py-4 bg-white text-slate-900 border border-slate-200 rounded-xl font-semibold hover:bg-slate-50 transition-all">
+                    View My History
+                </a>
+            </div>
+        </div>
+
+        <!-- Scroll Indicator -->
+        <div class="absolute bottom-10 left-1/2 -translate-x-1/2 z-10 animate-bounce">
+            <a href="#about" class="text-slate-400 hover:text-indigo-600 transition-colors">
+                <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3" />
+                </svg>
+            </a>
+        </div>
+    </section>
+
+    <!-- About & Skills -->
+    <section id="about" class="py-24 px-4 bg-white">
+        <div class="max-w-6xl mx-auto">
+            <div class="grid md:grid-cols-2 gap-16 items-center">
+                <div>
+                    <h2 class="text-3xl font-bold mb-6">A Decade of Crafting Digital Solutions</h2>
+                    <p class="text-slate-600 mb-6 text-lg leading-relaxed">
+                        Since I started my journey 10 years ago, I've helped businesses worldwide build robust, scalable, and visually stunning web applications. My approach combines deep technical expertise with a keen eye for user-centric design.
+                    </p>
+                    <p class="text-slate-600 mb-8 text-lg leading-relaxed">
+                        I believe in writing clean, maintainable code and staying ahead of the curve by mastering the latest industry standards.
+                    </p>
+                    <div class="grid grid-cols-2 gap-4">
+                        <div class="p-4 bg-slate-50 rounded-lg">
+                            <div class="text-3xl font-bold text-indigo-600 mb-1">10+</div>
+                            <div class="text-sm text-slate-500 uppercase tracking-wider">Years Exp</div>
+                        </div>
+                        <div class="p-4 bg-slate-50 rounded-lg">
+                            <div class="text-3xl font-bold text-indigo-600 mb-1">150+</div>
+                            <div class="text-sm text-slate-500 uppercase tracking-wider">Projects Done</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="space-y-6">
+                    <h3 class="text-xl font-bold mb-4">Core Expertise</h3>
+                    
+                    <div>
+                        <div class="flex justify-between mb-2">
+                            <span class="font-semibold">HTML5 & Semantic Web</span>
+                            <span class="text-indigo-600">95%</span>
+                        </div>
+                        <div class="w-full bg-slate-100 rounded-full h-2.5">
+                            <div class="bg-indigo-600 h-2.5 rounded-full" style="width: 95%"></div>
+                        </div>
+                    </div>
+
+                    <div>
+                        <div class="flex justify-between mb-2">
+                            <span class="font-semibold">Modern JavaScript (ES6+)</span>
+                            <span class="text-indigo-600">90%</span>
+                        </div>
+                        <div class="w-full bg-slate-100 rounded-full h-2.5">
+                            <div class="bg-indigo-600 h-2.5 rounded-full" style="width: 90%"></div>
+                        </div>
+                    </div>
+
+                    <div>
+                        <div class="flex justify-between mb-2">
+                            <span class="font-semibold">Tailwind CSS & Responsive Design</span>
+                            <span class="text-indigo-600">98%</span>
+                        </div>
+                        <div class="w-full bg-slate-100 rounded-full h-2.5">
+                            <div class="bg-indigo-600 h-2.5 rounded-full" style="width: 98%"></div>
+                        </div>
+                    </div>
+
+                    <div class="flex flex-wrap gap-2 pt-4">
+                        <span class="px-3 py-1 bg-slate-100 text-slate-700 text-sm rounded-md font-medium">React</span>
+                        <span class="px-3 py-1 bg-slate-100 text-slate-700 text-sm rounded-md font-medium">Node.js</span>
+                        <span class="px-3 py-1 bg-slate-100 text-slate-700 text-sm rounded-md font-medium">Git</span>
+                        <span class="px-3 py-1 bg-slate-100 text-slate-700 text-sm rounded-md font-medium">UI/UX Design</span>
+                        <span class="px-3 py-1 bg-slate-100 text-slate-700 text-sm rounded-md font-medium">Web Performance</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="py-24 px-4 bg-slate-50">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">What I Can Do For You</h2>
+                <p class="text-slate-600 max-w-2xl mx-auto">Leveraging a decade of experience to provide high-end freelance services.</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Service 1 -->
+                <div class="p-8 bg-white rounded-2xl border border-slate-100 hover:shadow-xl hover:-translate-y-1 transition-all">
+                    <div class="w-12 h-12 bg-indigo-100 rounded-xl flex items-center justify-center text-indigo-600 mb-6">
+                        <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4" />
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Custom Development</h3>
+                    <p class="text-slate-600">Tailor-made web applications built with clean code and modern frameworks to solve complex business problems.</p>
+                </div>
+                <!-- Service 2 -->
+                <div class="p-8 bg-white rounded-2xl border border-slate-100 hover:shadow-xl hover:-translate-y-1 transition-all">
+                    <div class="w-12 h-12 bg-indigo-100 rounded-xl flex items-center justify-center text-indigo-600 mb-6">
+                        <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 5a1 1 0 011-1h14a1 1 0 011 1v2a1 1 0 01-1 1H5a1 1 0 01-1-1V5zM4 13a1 1 0 011-1h6a1 1 0 011 1v6a1 1 0 01-1 1H5a1 1 0 01-1-1v-6zM16 13a1 1 0 011-1h2a1 1 0 011 1v6a1 1 0 01-1 1h-2a1 1 0 01-1-1v-6z" />
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">UI/UX Implementation</h3>
+                    <p class="text-slate-600">Converting design prototypes (Figma/Adobe XD) into pixel-perfect, responsive, and interactive reality using Tailwind CSS.</p>
+                </div>
+                <!-- Service 3 -->
+                <div class="p-8 bg-white rounded-2xl border border-slate-100 hover:shadow-xl hover:-translate-y-1 transition-all">
+                    <div class="w-12 h-12 bg-indigo-100 rounded-xl flex items-center justify-center text-indigo-600 mb-6">
+                        <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z" />
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Performance Audit</h3>
+                    <p class="text-slate-600">Optimizing existing websites for speed, accessibility, and SEO to ensure the best possible experience for your users.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-24 px-4 bg-white">
+        <div class="max-w-4xl mx-auto bg-indigo-600 rounded-3xl p-12 text-center text-white relative overflow-hidden">
+            <div class="relative z-10">
+                <h2 class="text-3xl md:text-5xl font-bold mb-6">Ready to work together?</h2>
+                <p class="text-indigo-100 text-lg mb-10 max-w-xl mx-auto">
+                    I'm currently available for freelance opportunities. Let's discuss how I can help bring your vision to life.
+                </p>
+                <a href="mailto:hello@ratul.me" class="inline-block px-10 py-5 bg-white text-indigo-600 rounded-2xl font-bold text-xl hover:scale-105 transition-all">
+                    Send me an Email
+                </a>
+                <div class="mt-12 flex justify-center space-x-6">
+                    <a href="#" class="hover:text-indigo-200 transition-colors">GitHub</a>
+                    <a href="#" class="hover:text-indigo-200 transition-colors">LinkedIn</a>
+                    <a href="#" class="hover:text-indigo-200 transition-colors">Twitter</a>
+                </div>
+            </div>
+            <!-- Decorative circle -->
+            <div class="absolute top-0 right-0 -translate-y-1/2 translate-x-1/2 w-64 h-64 bg-indigo-500 rounded-full opacity-50"></div>
+            <div class="absolute bottom-0 left-0 translate-y-1/2 -translate-x-1/2 w-96 h-96 bg-indigo-500 rounded-full opacity-30"></div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 border-t border-slate-100 text-center text-slate-500 text-sm">
+        <p>&copy; 2026 Ratul Chakrabarty. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
