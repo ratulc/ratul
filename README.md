@@ -1,6 +1,6 @@
-# Ratul Chakrabarty Portfolio
+# Ratul Chakraborty Portfolio
 
-A professional one-page portfolio for Ratul Chakrabarty, a freelancer with 10+ years of experience.
+A professional one-page portfolio for Ratul Chakraborty, a freelancer with 10+ years of experience.
 
 ## Technologies Used
 - **HTML5**: Semantic structure.
